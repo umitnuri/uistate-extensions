@@ -80,3 +80,12 @@ mavenPublishing {
         }
     }
 }
+
+configurations.testRuntimeClasspath {
+    resolutionStrategy {
+        // kctfork pins an older KSP stack; align it with kspVersion
+        force("com.google.devtools.ksp:symbol-processing-aa-embeddable:${libs.versions.kspVersion.get()}")
+        force("com.google.devtools.ksp:symbol-processing:${libs.versions.kspVersion.get()}")
+        force("com.google.devtools.ksp:symbol-processing-common-deps:${libs.versions.kspVersion.get()}")
+    }
+}

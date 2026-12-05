@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Dependency updates: Android Gradle Plugin 9.5.1 → 9.5.3, KSP 2.3.12 → 2.3.15, Compose BOM 2026.09.00 → 2026.12.00, `lifecycle-runtime-ktx` 2.11.0 → 2.11.1, Gradle wrapper 9.6.1 → 9.9.3, `actions/upload-artifact` v4 → v7.
+- App `compileSdk` minor level raised to 37.1 (androidx.compose.ui 1.13.x requires compiling against SDK 37.1 or later).
+- Kotlin held at 2.4.21 and kctfork (ksp-test) at 0.14.0: Kotlin 2.5.0 combined with kctfork 0.16.0 / KSP 2.3.14-2.3.15 crashes the KSP test stack (`PsiTokenUtilsKt` classloader clash), so the bump waits for a compatible KSP/kctfork release.
+- `LICENSE`: filled in the copyright placeholder (2024-2026 Umit Aydin).
+
 ## [1.3.6 / 1.3.5] - 2026-11-08
 
 ### Fixed
