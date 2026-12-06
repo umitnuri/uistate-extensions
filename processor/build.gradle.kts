@@ -23,7 +23,6 @@ dependencies {
     implementation(project(":annotation"))
     implementation(libs.ksp.api)
     testImplementation(libs.junit)
-    // In-repo replacement for dev.zacsweers.kctfork:ksp (kotlin-compile-testing).
     testImplementation(project(":compile-testing"))
 }
 
