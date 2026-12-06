@@ -10,6 +10,8 @@ plugins {
 android {
     namespace = "biz.aydin.uistate"
     compileSdk = 37
+    // required by compose-bom 2026.12.00 (androidx.compose.ui 1.13.x)
+    compileSdkMinor = 1
 
     defaultConfig {
         applicationId = "biz.aydin.uistate"
