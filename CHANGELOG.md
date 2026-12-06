@@ -7,8 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Internal `:compile-testing` module (`biz.aydin.compiletesting`): a mock-free implementation of the kotlin-compile-testing API surface used by the processor tests (`KotlinCompilation`, `SourceFile`, `configureKsp`, `kspIncremental`, `JvmCompilationResult`) driving KSP2's documented standalone entry point (`KotlinSymbolProcessing` from `symbol-processing-aa-embeddable`). Covered by its own unit tests at 100% line coverage in the aggregated Kover gate.
+
 ### Removed
-- The `dev.zacsweers.kctfork:ksp` (kotlin-compile-testing) test dependency. Processor tests now run against the new internal `:compile-testing` module (`biz.aydin.compiletesting`), a mock-free replacement that drives KSP2's documented standalone entry point (`KotlinSymbolProcessing` from `symbol-processing-aa-embeddable`) behind the same `KotlinCompilation`/`SourceFile`/`configureKsp` API shape, so only the test import lines changed.
+- The `dev.zacsweers.kctfork:ksp` (kotlin-compile-testing) test dependency. Processor tests now run against the `:compile-testing` module with the same API shape, so only the test import lines changed.
 
 ### Changed
 - Dependency updates: Android Gradle Plugin 9.5.1 → 9.5.3, KSP 2.3.12 → 2.3.15, Compose BOM 2026.09.00 → 2026.12.00, `lifecycle-runtime-ktx` 2.11.0 → 2.11.1, Gradle wrapper 9.6.1 → 9.9.3, `actions/upload-artifact` v4 → v7.

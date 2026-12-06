@@ -11,6 +11,7 @@ dependencies {
     kover(project(":annotation"))
     kover(project(":processor"))
     kover(project(":app"))
+    kover(project(":compile-testing"))
 }
 
 kover {
@@ -25,8 +26,6 @@ kover {
                         "biz.aydin.uistate.demoInterface.DemoInterfaceScreenKt*",
                         // KSP-generated extension files; inline code is measured at its call sites
                         "*.extensions.*",
-                        // test-only compile-testing harness (replaces kctfork); not production code
-                        "biz.aydin.compiletesting.*",
                     )
                 }
             }

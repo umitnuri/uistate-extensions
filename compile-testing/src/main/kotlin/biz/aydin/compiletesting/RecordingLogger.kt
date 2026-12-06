@@ -7,10 +7,6 @@ import com.google.devtools.ksp.symbol.NonExistLocation
 import java.io.PrintWriter
 import java.io.StringWriter
 
-/**
- * Collects all KSP log output into a single string, mirroring
- * `JvmCompilationResult.messages` of the removed kotlin-compile-testing dependency.
- */
 internal class RecordingLogger : KSPLogger {
     private val out = StringBuilder()
 
