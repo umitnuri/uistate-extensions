@@ -1,11 +1,11 @@
 package biz.aydin.processor
 
-import com.tschuchort.compiletesting.JvmCompilationResult
-import com.tschuchort.compiletesting.KotlinCompilation
-import com.tschuchort.compiletesting.SourceFile
-import com.tschuchort.compiletesting.configureKsp
-import com.tschuchort.compiletesting.kspIncremental
-import org.jetbrains.kotlin.compiler.plugin.ExperimentalCompilerApi
+import biz.aydin.compiletesting.JvmCompilationResult
+import biz.aydin.compiletesting.KotlinCompilation
+import biz.aydin.compiletesting.SourceFile
+import biz.aydin.compiletesting.configureKsp
+import biz.aydin.compiletesting.ExperimentalCompilerApi
+import biz.aydin.compiletesting.kspIncremental
 import org.junit.Assert
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

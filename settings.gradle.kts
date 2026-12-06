@@ -26,3 +26,4 @@ rootProject.name = "UIState"
 include(":app")
 include(":annotation")
 include(":processor")
+include(":compile-testing")

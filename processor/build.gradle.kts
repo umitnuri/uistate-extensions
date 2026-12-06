@@ -23,7 +23,8 @@ dependencies {
     implementation(project(":annotation"))
     implementation(libs.ksp.api)
     testImplementation(libs.junit)
-    testImplementation(libs.ksp.test)
+    // In-repo replacement for dev.zacsweers.kctfork:ksp (kotlin-compile-testing).
+    testImplementation(project(":compile-testing"))
 }
 
 publishing {
@@ -78,14 +79,5 @@ mavenPublishing {
             developerConnection =
                 "scm:git:ssh://git@https://github.com/umitnuri/uistate-extensions.git"
         }
-    }
-}
-
-configurations.testRuntimeClasspath {
-    resolutionStrategy {
-        // kctfork pins an older KSP stack; align it with kspVersion
-        force("com.google.devtools.ksp:symbol-processing-aa-embeddable:${libs.versions.kspVersion.get()}")
-        force("com.google.devtools.ksp:symbol-processing:${libs.versions.kspVersion.get()}")
-        force("com.google.devtools.ksp:symbol-processing-common-deps:${libs.versions.kspVersion.get()}")
     }
 }
