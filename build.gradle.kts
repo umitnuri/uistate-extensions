@@ -11,6 +11,7 @@ dependencies {
     kover(project(":annotation"))
     kover(project(":processor"))
     kover(project(":app"))
+    kover(project(":compile-testing"))
 }
 
 kover {
